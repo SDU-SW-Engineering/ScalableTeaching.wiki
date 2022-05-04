@@ -23,7 +23,7 @@ Revisioning should make it possible for the professor to see how a task has evol
 
 ## Collaboration
 
-Since each task repository is hosted and is isolated from the remaining part of the system, tasks can be easily shared between institutions. Partner universities should be able to add each other's task repositories to share a common list of tasks between students.
+Since each task repository is hosted and is isolated from the remaining part of the system, tasks can be easily shared between institutions. Partner universities should be able to add each other's task repositories to get a complete list of tasks comprised of each other's tasks.
 
 Each institution hosts a tasks repository available to other institutions that hold an access token.
 
