@@ -33,7 +33,7 @@ The picture above `SDU` allows the `Other University` to access their list of ta
 
 ## Wireframes
 
-From a workflow perspective, the workflow could implement as such:
+From a workflow perspective, the workflow could be implemented as such:
 
 Site admins add references to other task repositories:
 
