@@ -15,6 +15,12 @@ This should make it easier for professors to get a good overview of what tasks t
 
 Furthermore, each task repository should be its separate service, running on its endpoint (fx tasks.scalableteaching.dk)
 
+## Revisioning
+
+The task repository should also strive to make it easier to make revisions to a particular task, such that teaching assistants can make variations on tasks, for example if they need to support a later JDK version or just want another flair. 
+
+Revisioning should make it possible for the professor to see how a task has developed through time and be able to pick and old version, if deemed more fitting.
+
 ## Collaboration
 
 Since each task repository is hosted and is isolated from the remaining part of the system, tasks can be easily shared between institutions. Partner universities should be able to add each other's task repositories to share a common list of tasks between students.
