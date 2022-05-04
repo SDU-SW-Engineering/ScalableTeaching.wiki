@@ -17,9 +17,9 @@ Furthermore, each task repository should be its separate service, running on its
 
 ## Revisioning
 
-The task repository should also strive to make it easier to make revisions to a particular task, such that teaching assistants can make variations on tasks, for example if they need to support a later JDK version or just want another flair. 
+The task repository should also strive to make it easier to make revisions to a particular task, such that teaching assistants can make variations on tasks, for example, if they need to support a later JDK version or just want another flair. 
 
-Revisioning should make it possible for the professor to see how a task has developed through time and be able to pick and old version, if deemed more fitting.
+Revisioning should make it possible for the professor to see how a task has evolved through time and be able to pick an old version if deemed more fitting.
 
 ## Collaboration
 
