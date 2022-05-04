@@ -13,7 +13,7 @@ A task repository is essentially a central place each institution can save all i
 
 This should make it easier for professors to get a good overview of what tasks they have available for their students and allow them to create new assignments linked to those tasks efficiently.
 
-Furthermore, each task repository should be its separate service, running on its endpoint (fx tasks.scalableteaching.dk)
+Furthermore, each task repository should be its separate service, running on its own endpoint (fx tasks.scalableteaching.dk)
 
 ## Revisioning
 
