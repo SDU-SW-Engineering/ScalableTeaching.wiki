@@ -37,47 +37,53 @@ This section will cover all featuers related to tasks.
 
 Quick notes on terminology for this chapter:
  - Task: An actual object in Scalable Teaching, refferes to any work a student has to do.
- - Excercise: A type of Task that does not require handing the completed work in. This is behavior achived through module configuration of a task.
+ - Excercise: A type of Task that does not require handing in the completed work. This is behavior achived through module configuration of a task.
  - Assignment: A type of Task that needs to be handed in, often for grading and feedback. This is behavior achived through module configuration of a task.
+ - Project: Whenever a student start a task they are assigned a project. Depending on the module configuration projects can contain information on a students progress through a task, a link to the students repository and/or the students grade
 
 ## Creating a task
 Task creation is done by navigating to the "Tasks" tab on the course overview page.
-Tasks can either be shown in groups in the main list or as special tasks in the sidebar and they can easily be move around between groups and between the main list and sidebar.
+Tasks can either be shown in groups in the main list or as special tasks in the sidebar on the right and they can easily be move around between groups and between the main list and sidebar.
 
-When clicking the "Create task" button a popup for entering the task name will appear, this name can also be changed later. **Please note:** all tasks in a course must be given unique names.
+When clicking the "Create task" button a popup for entering the task name will appear, this name can also be changed later.
+**Please note:** all tasks in a course must be given unique names.
 Once a name has been entered you will be taken to the "Basic Information" page for the Task. All information on this page must be set before the task can be published to students. This information can also be changed later.
 
-Once the basic information is set modules need to be configured for tasks to the the appropriate behavior.
+Once the basic information is set modules need to be configured for tasks to have the appropriate behavior.
 The modules and recomended configuration will be covered later.
 
 
 ## Project management
+Whenever a student starts a task they are assigned a project. This is mainly relevant when the Template-modul is active since the project keeps track of a students assigned repository.
+Projects can be reset by students under the "Settings" tab in the task view. Projects can also be reset by teachers by navigating to the "Students" tab in the sidebar in the task admin view.
+Projects can only be reset if it is before the deadline and the student has not marked the task as completed (if the "Mark as Done" module is enabled).
 
 ## Modules
+Task behavior is dictated by a seriese of modules. This chapter will cover all of the modules, what they do, if they depend on or conflict with any other modules and lastly any notes or good-to-knows when using the module.
 ### Mark As Done
-**Purpose:**
-**Dependencies:**
-**Conflicts:**
+**Purpose:** Allows students to manually track their progress through tasks
+**Dependencies:** None
+**Conflicts:** Subtasks, Subtask Grading and Feedback, Automatic Grading
 **Notes:**
 ### Link Repository
-**Purpose:**
-**Dependencies:**
-**Conflicts:**
-**Notes:**
+**Purpose:** Allows a teacher to give students code contained in a GitLab repository
+**Dependencies:** None
+**Conflicts:** None
+**Notes:** The exact behavior is sligthly changed if the Template-modul is enabled. When the Templade-modul is dissabled it assignes the students the "Reporter" role to the template repository. When the Templade-modul is enabled the template repository is forked for each student and they are assigned the "Developer" role.
 ### Template
-**Purpose:**
-**Dependencies:**
-**Conflicts:**
-**Notes:**
+**Purpose:** To give each student their own repository for a task and thereby the abillity to hand-in their work.
+**Dependencies:** Link Repository
+**Conflicts:** None
+**Notes:** If many projects are likley to be created in a short amount of time the use of the Preload Repositories module is heavily recomended to minimize straine on the GitLab server.
 ### Subtasks
-**Purpose:**
-**Dependencies:**
-**Conflicts:**
-**Notes:**
+**Purpose:** To allow for the creation of subtasks guiding students students through a task.
+**Dependencies:** Template
+**Conflicts:** Mark as Done
+**Notes:** This module requires either the "Automatic Grading" or "Subtask Grading and Feedback" module installed, to allow grading subtasks.
 ### Automatic Grading (Out of order)
-**Purpose:**
-**Dependencies:**
-**Conflicts:**
+**Purpose:** To allow Scalable teaching to automatically mark tasks as passed or failed depending on the certain criterea.
+**Dependencies:** Build Tracking
+**Conflicts:** Mark as Done
 **Notes:**
 ### Build Tracking
 **Purpose:**
